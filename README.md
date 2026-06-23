@@ -3,7 +3,7 @@
 **Học viên:** Dương Đức Cường  
 **Mã số sinh viên:** 2A202600794  
 **Trường:** VinUniversity  
-**Lớp:** AICB - Phase 2 - Track 2 - Tuần 4  
+**Lớp:** C401 - Track 3  
 
 Dự án này chứa toàn bộ mã nguồn, dữ liệu thực nghiệm và báo cáo kết quả thực hành xây dựng hệ thống **GraphRAG** (Retrieval-Augmented Generation dựa trên Đồ thị tri thức) cục bộ và so sánh đối chứng với **Flat RAG** truyền thống.
 
